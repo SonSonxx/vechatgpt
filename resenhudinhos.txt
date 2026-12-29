@@ -1,0 +1,1554 @@
+16:16:48 -- :1: Expected identifier when parsing expression, got ``
+16:16:57 -- 
+==========	Workspace.RenderedMovingAnimals	==========
+16:16:57 -- CHILD:	Fluriflura	| CLASS:	Model	| PARTS:	47
+16:16:57 --   PIVOT:	-410.75201416015625, -9.5, 239.21592712402344
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	Cube.002	|	MeshPart
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 --   SUB:	Cube.003	|	MeshPart
+16:16:57 --   SUB:	AnimationController	|	Humanoid
+16:16:57 -- CHILD:	Bananita Dolphinita	| CLASS:	Model	| PARTS:	70
+16:16:57 --   PIVOT:	-410.75201416015625, -9.5, 209.21481323242188
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	Cube.003	|	MeshPart
+16:16:57 --   SUB:	Cube.002	|	MeshPart
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 --   SUB:	Cube.015	|	MeshPart
+16:16:57 --   SUB:	AnimationController	|	Humanoid
+16:16:57 -- CHILD:	Lirilì Larilà	| CLASS:	Model	| PARTS:	50
+16:16:57 --   PIVOT:	-410.75201416015625, -9.5, 179.21331787109375
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	Cube.005	|	MeshPart
+16:16:57 --   SUB:	Cube.004	|	MeshPart
+16:16:57 --   SUB:	Cube.003	|	MeshPart
+16:16:57 --   SUB:	Cube.002	|	MeshPart
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 --   SUB:	Cube.031	|	MeshPart
+16:16:57 --   SUB:	AnimationController	|	Humanoid
+16:16:57 -- CHILD:	Brr Brr Patapim	| CLASS:	Model	| PARTS:	59
+16:16:57 --   PIVOT:	-410.75201416015625, -9.5, 149.2185516357422
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	Plane.006	|	MeshPart
+16:16:57 --   SUB:	Plane.005	|	MeshPart
+16:16:57 --   SUB:	Plane.004	|	MeshPart
+16:16:57 --   SUB:	Plane.003	|	MeshPart
+16:16:57 --   SUB:	Plane.002	|	MeshPart
+16:16:57 --   SUB:	Plane.001	|	MeshPart
+16:16:57 --   SUB:	AnimationController	|	Humanoid
+16:16:57 -- CHILD:	Noobini Pizzanini	| CLASS:	Model	| PARTS:	35
+16:16:57 --   PIVOT:	-410.75201416015625, -9.5, 119.21842193603516
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 --   SUB:	Cube	|	MeshPart
+16:16:57 --   SUB:	AnimationController	|	Humanoid
+16:16:57 -- CHILD:	Tim Cheese	| CLASS:	Model	| PARTS:	52
+16:16:57 --   PIVOT:	-410.75201416015625, -9.5, 89.22403717041016
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	Cube.006	|	MeshPart
+16:16:57 --   SUB:	Cube.005	|	MeshPart
+16:16:57 --   SUB:	Cube.004	|	MeshPart
+16:16:57 --   SUB:	Cube.003	|	MeshPart
+16:16:57 --   SUB:	Cube.002	|	MeshPart
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 --   SUB:	Cube.030	|	MeshPart
+16:16:57 --   SUB:	AnimationController	|	Humanoid
+16:16:57 -- CHILD:	Svinina Bombardino	| CLASS:	Model	| PARTS:	52
+16:16:57 --   PIVOT:	-410.75201416015625, -9.5, 59.22243118286133
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	Cube.002	|	MeshPart
+16:16:57 --   SUB:	Cube.005	|	MeshPart
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 --   SUB:	Cube.004	|	MeshPart
+16:16:57 --   SUB:	Cube	|	MeshPart
+16:16:57 --   SUB:	AnimationController	|	Humanoid
+16:16:57 -- CHILD:	Perochello Lemonchello	| CLASS:	Model	| PARTS:	48
+16:16:57 --   PIVOT:	-410.75201416015625, -9.5, 29.224029541015625
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 --   SUB:	Cube.008	|	MeshPart
+16:16:57 --   SUB:	Sphere.001	|	MeshPart
+16:16:57 --   SUB:	Cube.007	|	MeshPart
+16:16:57 --   SUB:	AnimationController	|	Humanoid
+16:16:57 -- CHILD:	Pipi Kiwi	| CLASS:	Model	| PARTS:	68
+16:16:57 --   PIVOT:	-410.75201416015625, -9.5, -0.7763597965240479
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	Sphere.001	|	MeshPart
+16:16:57 --   SUB:	Cube.007	|	MeshPart
+16:16:57 --   SUB:	Cube.008	|	MeshPart
+16:16:57 --   SUB:	Cube.005	|	MeshPart
+16:16:57 --   SUB:	Cube.011	|	MeshPart
+16:16:57 --   SUB:	Cube.004	|	MeshPart
+16:16:57 --   SUB:	Cube.030	|	MeshPart
+16:16:57 --   SUB:	Cube.002	|	MeshPart
+16:16:57 --   SUB:	Sphere	|	MeshPart
+16:16:57 --   SUB:	AnimationController	|	Humanoid
+16:16:57 -- CHILD:	Noobini Pizzanini	| CLASS:	Model	| PARTS:	35
+16:16:57 --   PIVOT:	-410.75201416015625, -9.5, -30.78564453125
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 --   SUB:	Cube	|	MeshPart
+16:16:57 --   SUB:	AnimationController	|	Humanoid
+16:16:57 -- CHILD:	Trippi Troppi	| CLASS:	Model	| PARTS:	48
+16:16:57 --   PIVOT:	-410.75201416015625, -9.5, -60.77313995361328
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	trippitroppi.003	|	MeshPart
+16:16:57 --   SUB:	trippitroppi.001	|	MeshPart
+16:16:57 --   SUB:	trippitroppi	|	MeshPart
+16:16:57 --   SUB:	AnimationController	|	Humanoid
+16:16:57 -- CHILD:	Gangster Footera	| CLASS:	Model	| PARTS:	41
+16:16:57 --   PIVOT:	-410.75201416015625, -9.5, -90.77234649658203
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	Cube.004	|	MeshPart
+16:16:57 --   SUB:	Cube.003	|	MeshPart
+16:16:57 --   SUB:	Cube.002	|	MeshPart
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 --   SUB:	Cube.054	|	MeshPart
+16:16:57 --   SUB:	AnimationController	|	Humanoid
+16:16:57 -- CHILD:	Ta Ta Ta Ta Sahur	| CLASS:	Model	| PARTS:	60
+16:16:57 --   PIVOT:	-410.75201416015625, -9.5, -120.76827239990234
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 --   SUB:	Cube.002	|	MeshPart
+16:16:57 --   SUB:	Plane	|	MeshPart
+16:16:57 --   SUB:	Cube.003	|	MeshPart
+16:16:57 --   SUB:	AnimationController	|	Humanoid
+16:16:57 -- 
+==========	ReplicatedStorage.Controllers.AssetStreamController.AssetCache	==========
+16:16:57 -- CHILD:	Trulimero Trulicina	| CLASS:	Model	| PARTS:	59
+16:16:57 --   PIVOT:	608.9619140625, -37.849700927734375, -127.56175231933594
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	Cube.005	|	MeshPart
+16:16:57 --   SUB:	Cube.004	|	MeshPart
+16:16:57 --   SUB:	Cube.003	|	MeshPart
+16:16:57 --   SUB:	Cube.002	|	MeshPart
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 --   SUB:	Cube.012	|	MeshPart
+16:16:57 -- CHILD:	Money Money Puggy	| CLASS:	Model	| PARTS:	89
+16:16:57 --   PIVOT:	176.77362060546875, -3.2475857734680176, -26.27272605895996
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	Cylinder.001	|	MeshPart
+16:16:57 --   SUB:	Cylinder.002	|	MeshPart
+16:16:57 --   SUB:	Cylinder.004	|	MeshPart
+16:16:57 --   SUB:	Cylinder.005	|	MeshPart
+16:16:57 --   SUB:	Cylinder.006	|	MeshPart
+16:16:57 --   SUB:	Cylinder.007	|	MeshPart
+16:16:57 --   SUB:	Cylinder.010	|	MeshPart
+16:16:57 --   SUB:	Cylinder.011	|	MeshPart
+16:16:57 --   SUB:	Cylinder.012	|	MeshPart
+16:16:57 --   SUB:	Cylinder.013	|	MeshPart
+16:16:57 --   SUB:	Cylinder.014	|	MeshPart
+16:16:57 --   SUB:	Cylinder.015	|	MeshPart
+16:16:57 --   SUB:	Cylinder.016	|	MeshPart
+16:16:57 --   SUB:	Cylinder.017	|	MeshPart
+16:16:57 --   SUB:	Cylinder.018	|	MeshPart
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 -- CHILD:	Avocadini Guffo	| CLASS:	Model	| PARTS:	47
+16:16:57 --   PIVOT:	962.9385375976562, 149.11622619628906, 380.5352478027344
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 --   SUB:	Sphere.002	|	MeshPart
+16:16:57 --   SUB:	Sphere.001	|	MeshPart
+16:16:57 --   SUB:	Cube.007	|	MeshPart
+16:16:57 --   SUB:	Cube.006	|	MeshPart
+16:16:57 --   SUB:	Cylinder.001	|	MeshPart
+16:16:57 --   SUB:	Sphere	|	MeshPart
+16:16:57 -- CHILD:	Tictac Sahur	| CLASS:	Model	| PARTS:	89
+16:16:57 --   PIVOT:	-212.82870483398438, 6.24057149887085, -18.03325843811035
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	Cube.002	|	MeshPart
+16:16:57 --   SUB:	Cube.004	|	MeshPart
+16:16:57 --   SUB:	Cube.010	|	MeshPart
+16:16:57 --   SUB:	Cube.013	|	MeshPart
+16:16:57 --   SUB:	Cube.014	|	MeshPart
+16:16:57 --   SUB:	Cube.015	|	MeshPart
+16:16:57 --   SUB:	Cube.016	|	MeshPart
+16:16:57 --   SUB:	Cube.017	|	MeshPart
+16:16:57 --   SUB:	Cube.022	|	MeshPart
+16:16:57 --   SUB:	Cube.023	|	MeshPart
+16:16:57 --   SUB:	Cube.025	|	MeshPart
+16:16:57 --   SUB:	Cube.027	|	MeshPart
+16:16:57 --   SUB:	Cube.028	|	MeshPart
+16:16:57 --   SUB:	Cube.029	|	MeshPart
+16:16:57 --   SUB:	Cylinder.001	|	MeshPart
+16:16:57 --   SUB:	surface	|	MeshPart
+16:16:57 --   SUB:	Cylinder.004	|	MeshPart
+16:16:57 --   SUB:	Cylinder.005	|	MeshPart
+16:16:57 --   SUB:	Torus	|	MeshPart
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 -- CHILD:	Ta Ta Ta Ta Sahur	| CLASS:	Model	| PARTS:	59
+16:16:57 --   PIVOT:	590.23876953125, -31.66696548461914, -131.1289825439453
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 --   SUB:	Cube.002	|	MeshPart
+16:16:57 --   SUB:	Plane	|	MeshPart
+16:16:57 --   SUB:	Cube.003	|	MeshPart
+16:16:57 -- CHILD:	Tang Tang Keletang	| CLASS:	Model	| PARTS:	88
+16:16:57 --   PIVOT:	144.3405303955078, -3.541172981262207, -24.15113639831543
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	Cube	|	MeshPart
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 --   SUB:	Cube.002	|	MeshPart
+16:16:57 --   SUB:	Cube.003	|	MeshPart
+16:16:57 --   SUB:	Cube.004	|	MeshPart
+16:16:57 --   SUB:	Cube.005	|	MeshPart
+16:16:57 --   SUB:	Cube.006	|	MeshPart
+16:16:57 --   SUB:	Cube.007	|	MeshPart
+16:16:57 --   SUB:	Cube.008	|	MeshPart
+16:16:57 --   SUB:	Cube.009	|	MeshPart
+16:16:57 --   SUB:	Cube.010	|	MeshPart
+16:16:57 --   SUB:	Cube.011	|	MeshPart
+16:16:57 --   SUB:	Cube.013	|	MeshPart
+16:16:57 --   SUB:	Cube.014	|	MeshPart
+16:16:57 --   SUB:	Cube.015	|	MeshPart
+16:16:57 --   SUB:	Cube.016	|	MeshPart
+16:16:57 --   SUB:	Cube.018	|	MeshPart
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 -- CHILD:	Garama and Madundung	| CLASS:	Model	| PARTS:	97
+16:16:57 --   PIVOT:	-121.91969299316406, 4.152379035949707, 69.84984588623047
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	Cube.011	|	MeshPart
+16:16:57 --   SUB:	Cube.012	|	MeshPart
+16:16:57 --   SUB:	Cube.016	|	MeshPart
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	Cube.003	|	MeshPart
+16:16:57 --   SUB:	Cube.031	|	MeshPart
+16:16:57 --   SUB:	Cube	|	MeshPart
+16:16:57 --   SUB:	Cube.002	|	MeshPart
+16:16:57 -- CHILD:	Nutcracko Turbo Express	| CLASS:	Model	| PARTS:	108
+16:16:57 --   PIVOT:	49.30363082885742, -6.347938060760498, -101.6047134399414
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	NutcrackoTurboExpress_11	|	MeshPart
+16:16:57 --   SUB:	NutcrackoTurboExpress_19	|	MeshPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	NutcrackoTurboExpress_07	|	MeshPart
+16:16:57 --   SUB:	NutcrackoTurboExpress_05	|	MeshPart
+16:16:57 --   SUB:	NutcrackoTurboExpress_17	|	MeshPart
+16:16:57 --   SUB:	NutcrackoTurboExpress_32	|	MeshPart
+16:16:57 --   SUB:	NutcrackoTurboExpress_21	|	MeshPart
+16:16:57 --   SUB:	NutcrackoTurboExpress_30	|	MeshPart
+16:16:57 --   SUB:	NutcrackoTurboExpress_20	|	MeshPart
+16:16:57 --   SUB:	NutcrackoTurboExpress_15	|	MeshPart
+16:16:57 --   SUB:	NutcrackoTurboExpress_12	|	MeshPart
+16:16:57 --   SUB:	NutcrackoTurboExpress_18	|	MeshPart
+16:16:57 --   SUB:	NutcrackoTurboExpress_25	|	MeshPart
+16:16:57 --   SUB:	NutcrackoTurboExpress_27	|	MeshPart
+16:16:57 --   SUB:	NutcrackoTurboExpress_22	|	MeshPart
+16:16:57 --   SUB:	NutcrackoTurboExpress_Atlas	|	MeshPart
+16:16:57 --   SUB:	NutcrackoTurboExpress_10	|	MeshPart
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	NutcrackoTurboExpress_09	|	MeshPart
+16:16:57 --   SUB:	NutcrackoTurboExpress_08	|	MeshPart
+16:16:57 --   SUB:	NutcrackoTurboExpress_06	|	MeshPart
+16:16:57 --   SUB:	NutcrackoTurboExpress_04	|	MeshPart
+16:16:57 --   SUB:	NutcrackoTurboExpress_23	|	MeshPart
+16:16:57 --   SUB:	NutcrackoTurboExpress_13	|	MeshPart
+16:16:57 --   SUB:	NutcrackoTurboExpress_31	|	MeshPart
+16:16:57 --   SUB:	NutcrackoTurboExpress_16	|	MeshPart
+16:16:57 --   SUB:	NutcrackoTurboExpress_29	|	MeshPart
+16:16:57 --   SUB:	NutcrackoTurboExpress_14	|	MeshPart
+16:16:57 --   SUB:	NutcrackoTurboExpress_24	|	MeshPart
+16:16:57 --   SUB:	NutcrackoTurboExpress_01	|	MeshPart
+16:16:57 --   SUB:	NutcrackoTurboExpress_26	|	MeshPart
+16:16:57 --   SUB:	NutcrackoTurboExpress_03	|	MeshPart
+16:16:57 --   SUB:	NutcrackoTurboExpress_28	|	MeshPart
+16:16:57 --   SUB:	NutcrackoTurboExpress_33	|	MeshPart
+16:16:57 --   SUB:	NutcrackoTurboExpress_02	|	MeshPart
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 -- CHILD:	Fluriflura	| CLASS:	Model	| PARTS:	46
+16:16:57 --   PIVOT:	872.2944946289062, -31.908851623535156, -131.5789794921875
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	Cube.002	|	MeshPart
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 --   SUB:	Cube.003	|	MeshPart
+16:16:57 -- CHILD:	Talpa Di Fero	| CLASS:	Model	| PARTS:	62
+16:16:57 --   PIVOT:	688.397216796875, -35.56573486328125, -121.34739685058594
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	Cube.007	|	MeshPart
+16:16:57 --   SUB:	Cube.012	|	MeshPart
+16:16:57 --   SUB:	Cube.008	|	MeshPart
+16:16:57 --   SUB:	Cube.003	|	MeshPart
+16:16:57 --   SUB:	Cube.002	|	MeshPart
+16:16:57 -- CHILD:	Bananito	| CLASS:	Model	| PARTS:	102
+16:16:57 --   PIVOT:	-225.76986694335938, -3.1794586181640625, -37.284523010253906
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	Cube.040	|	MeshPart
+16:16:57 --   SUB:	Cube.039	|	MeshPart
+16:16:57 --   SUB:	Cube.038	|	MeshPart
+16:16:57 --   SUB:	Cube.034	|	MeshPart
+16:16:57 --   SUB:	Cube.028	|	MeshPart
+16:16:57 --   SUB:	Cube.027	|	MeshPart
+16:16:57 --   SUB:	Cube.026	|	MeshPart
+16:16:57 --   SUB:	Cube.025	|	MeshPart
+16:16:57 --   SUB:	Cube.024	|	MeshPart
+16:16:57 --   SUB:	Cube.023	|	MeshPart
+16:16:57 --   SUB:	Cube.020	|	MeshPart
+16:16:57 --   SUB:	Cube.019	|	MeshPart
+16:16:57 --   SUB:	Cube.021	|	MeshPart
+16:16:57 --   SUB:	Cube.022	|	MeshPart
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 --   SUB:	Cube.002	|	MeshPart
+16:16:57 --   SUB:	Cube.005	|	MeshPart
+16:16:57 --   SUB:	Cube.006	|	MeshPart
+16:16:57 --   SUB:	Cube.007	|	MeshPart
+16:16:57 --   SUB:	Cube.008	|	MeshPart
+16:16:57 --   SUB:	Cube.009	|	MeshPart
+16:16:57 --   SUB:	Cube.010	|	MeshPart
+16:16:57 --   SUB:	Cube.011	|	MeshPart
+16:16:57 --   SUB:	Cube.012	|	MeshPart
+16:16:57 --   SUB:	Cube.013	|	MeshPart
+16:16:57 --   SUB:	Cube.014	|	MeshPart
+16:16:57 --   SUB:	Cube.015	|	MeshPart
+16:16:57 --   SUB:	Cube.016	|	MeshPart
+16:16:57 --   SUB:	Cube.018	|	MeshPart
+16:16:57 -- CHILD:	Noelito Spinito	| CLASS:	Model	| PARTS:	97
+16:16:57 --   PIVOT:	-178.8309326171875, 172.08253479003906, -70.22054290771484
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	NoelitoSpinito_10	|	MeshPart
+16:16:57 --   SUB:	NoelitoSpinito_08	|	MeshPart
+16:16:57 --   SUB:	NoelitoSpinito_13	|	MeshPart
+16:16:57 --   SUB:	NoelitoSpinito_21	|	MeshPart
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	NoelitoSpinito_02	|	MeshPart
+16:16:57 --   SUB:	NoelitoSpinito_16	|	MeshPart
+16:16:57 --   SUB:	NoelitoSpinito_17	|	MeshPart
+16:16:57 --   SUB:	NoelitoSpinito_23	|	MeshPart
+16:16:57 --   SUB:	NoelitoSpinito_06	|	MeshPart
+16:16:57 --   SUB:	NoelitoSpinito_24	|	MeshPart
+16:16:57 --   SUB:	NoelitoSpinito_Atlas	|	MeshPart
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	NoelitoSpinito_20	|	MeshPart
+16:16:57 --   SUB:	NoelitoSpinito_07	|	MeshPart
+16:16:57 --   SUB:	NoelitoSpinito_09	|	MeshPart
+16:16:57 --   SUB:	NoelitoSpinito_15	|	MeshPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	NoelitoSpinito_12	|	MeshPart
+16:16:57 --   SUB:	NoelitoSpinito_05	|	MeshPart
+16:16:57 --   SUB:	NoelitoSpinito_11	|	MeshPart
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	NoelitoSpinito_22	|	MeshPart
+16:16:57 --   SUB:	NoelitoSpinito_04	|	MeshPart
+16:16:57 --   SUB:	NoelitoSpinito_01	|	MeshPart
+16:16:57 --   SUB:	NoelitoSpinito_18	|	MeshPart
+16:16:57 --   SUB:	NoelitoSpinito_19	|	MeshPart
+16:16:57 --   SUB:	NoelitoSpinito_14	|	MeshPart
+16:16:57 --   SUB:	NoelitoSpinito_03	|	MeshPart
+16:16:57 -- CHILD:	Belula Beluga	| CLASS:	Model	| PARTS:	58
+16:16:57 --   PIVOT:	-538.9068603515625, 171.10269165039062, 58.410987854003906
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	Cube.065	|	MeshPart
+16:16:57 --   SUB:	Cube.066	|	MeshPart
+16:16:57 --   SUB:	Cube.067	|	MeshPart
+16:16:57 --   SUB:	Cube.068	|	MeshPart
+16:16:57 --   SUB:	Cube.069	|	MeshPart
+16:16:57 --   SUB:	Cube.070	|	MeshPart
+16:16:57 --   SUB:	Cube.071	|	MeshPart
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 -- CHILD:	Los Tralaleritos	| CLASS:	Model	| PARTS:	75
+16:16:57 --   PIVOT:	-812.61474609375, 65.7800064086914, 476.0038757324219
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 --   SUB:	Cube.006	|	MeshPart
+16:16:57 --   SUB:	Cube.011	|	MeshPart
+16:16:57 --   SUB:	Cube.009	|	MeshPart
+16:16:57 -- CHILD:	Las Tralaleritas	| CLASS:	Model	| PARTS:	76
+16:16:57 --   PIVOT:	-1299.20166015625, -13.28054141998291, 1025.5931396484375
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	Cube.010	|	MeshPart
+16:16:57 --   SUB:	Cube.004	|	MeshPart
+16:16:57 --   SUB:	Cube.003	|	MeshPart
+16:16:57 --   SUB:	Cube.006	|	MeshPart
+16:16:57 --   SUB:	Cube.002	|	MeshPart
+16:16:57 -- CHILD:	Graipuss Medussi	| CLASS:	Model	| PARTS:	81
+16:16:57 --   PIVOT:	-209.93951416015625, -3.4952003955841064, 219.34658813476562
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	Cube.004	|	MeshPart
+16:16:57 --   SUB:	Circle.001	|	MeshPart
+16:16:57 --   SUB:	Circle	|	MeshPart
+16:16:57 --   SUB:	Cube	|	MeshPart
+16:16:57 -- CHILD:	Arcadopus	| CLASS:	Model	| PARTS:	153
+16:16:57 --   PIVOT:	-138.70448303222656, 18.092876434326172, -1.205331802368164
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	Cube.019	|	MeshPart
+16:16:57 --   SUB:	Cube.025	|	MeshPart
+16:16:57 --   SUB:	Cube.020	|	MeshPart
+16:16:57 --   SUB:	Cube.023	|	MeshPart
+16:16:57 --   SUB:	Cube.024	|	MeshPart
+16:16:57 --   SUB:	Cube.017	|	MeshPart
+16:16:57 --   SUB:	Cube.022	|	MeshPart
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	Cube.002	|	MeshPart
+16:16:57 --   SUB:	Cube.004	|	MeshPart
+16:16:57 --   SUB:	Cube.007	|	MeshPart
+16:16:57 --   SUB:	Cube.008	|	MeshPart
+16:16:57 --   SUB:	Cube.009	|	MeshPart
+16:16:57 --   SUB:	Cube.010	|	MeshPart
+16:16:57 --   SUB:	Cube.011	|	MeshPart
+16:16:57 --   SUB:	Cube.012	|	MeshPart
+16:16:57 --   SUB:	Cube.013	|	MeshPart
+16:16:57 --   SUB:	Cube.014	|	MeshPart
+16:16:57 --   SUB:	Cube.015	|	MeshPart
+16:16:57 -- CHILD:	Star Lucky Block	| CLASS:	Model	| PARTS:	55
+16:16:57 --   PIVOT:	-9.43362692851224e-07, -0.540189266204834, 0.2679242491722107
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	XmasStar_02	|	MeshPart
+16:16:57 --   SUB:	XmasStar_03	|	MeshPart
+16:16:57 --   SUB:	XmasStar_04	|	MeshPart
+16:16:57 --   SUB:	XmasStar_05	|	MeshPart
+16:16:57 --   SUB:	XmasStar_01	|	MeshPart
+16:16:57 --   SUB:	XmasStar_Atlas	|	MeshPart
+16:16:57 --   SUB:	XmasStar_08	|	MeshPart
+16:16:57 --   SUB:	XmasStar_07	|	MeshPart
+16:16:57 --   SUB:	XmasStar_06	|	MeshPart
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 -- CHILD:	Jolly Narwhal	| CLASS:	Model	| PARTS:	97
+16:16:57 --   PIVOT:	-49.18145751953125, -1.1649034023284912, -105.63578033447266
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	JollyNarwhal_13	|	MeshPart
+16:16:57 --   SUB:	JollyNarwhal_20	|	MeshPart
+16:16:57 --   SUB:	JollyNarwhal_09	|	MeshPart
+16:16:57 --   SUB:	JollyNarwhal_03	|	MeshPart
+16:16:57 --   SUB:	JollyNarwhal_12	|	MeshPart
+16:16:57 --   SUB:	JollyNarwhal_02	|	MeshPart
+16:16:57 --   SUB:	JollyNarwhal_21	|	MeshPart
+16:16:57 --   SUB:	JollyNarwhal_16	|	MeshPart
+16:16:57 --   SUB:	JollyNarwhal_Atlas	|	MeshPart
+16:16:57 --   SUB:	JollyNarwhal_06	|	MeshPart
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	JollyNarwhal_11	|	MeshPart
+16:16:57 --   SUB:	JollyNarwhal_22	|	MeshPart
+16:16:57 --   SUB:	JollyNarwhal_23	|	MeshPart
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	JollyNarwhal_24	|	MeshPart
+16:16:57 --   SUB:	JollyNarwhal_15	|	MeshPart
+16:16:57 --   SUB:	JollyNarwhal_19	|	MeshPart
+16:16:57 --   SUB:	JollyNarwhal_05	|	MeshPart
+16:16:57 --   SUB:	JollyNarwhal_08	|	MeshPart
+16:16:57 --   SUB:	JollyNarwhal_01	|	MeshPart
+16:16:57 --   SUB:	JollyNarwhal_14	|	MeshPart
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	JollyNarwhal_07	|	MeshPart
+16:16:57 --   SUB:	JollyNarwhal_04	|	MeshPart
+16:16:57 --   SUB:	JollyNarwhal_10	|	MeshPart
+16:16:57 --   SUB:	JollyNarwhal_17	|	MeshPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	JollyNarwhal_18	|	MeshPart
+16:16:57 -- CHILD:	Tang Tang Keletang	| CLASS:	Folder	| PARTS:	1
+16:16:57 --   SUB:	HeadAttachment	|	Attachment
+16:16:57 -- CHILD:	Tictac Sahur	| CLASS:	Folder	| PARTS:	1
+16:16:57 --   SUB:	HeadAttachment	|	Attachment
+16:16:57 -- CHILD:	Premium Star Lucky Block	| CLASS:	Model	| PARTS:	55
+16:16:57 --   PIVOT:	-9.43362692851224e-07, 5.715595245361328, 0.2679232358932495
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	XmasStar_02	|	MeshPart
+16:16:57 --   SUB:	XmasStar_03	|	MeshPart
+16:16:57 --   SUB:	XmasStar_04	|	MeshPart
+16:16:57 --   SUB:	XmasStar_05	|	MeshPart
+16:16:57 --   SUB:	XmasStar_01	|	MeshPart
+16:16:57 --   SUB:	XmasStar_Atlas	|	MeshPart
+16:16:57 --   SUB:	XmasStar_08	|	MeshPart
+16:16:57 --   SUB:	XmasStar_07	|	MeshPart
+16:16:57 --   SUB:	XmasStar_06	|	MeshPart
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 -- CHILD:	Chill Chili	| CLASS:	Model	| PARTS:	94
+16:16:57 --   PIVOT:	-49.18145751953125, -3.2401132583618164, -106.91645812988281
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	ChillChilli_14	|	MeshPart
+16:16:57 --   SUB:	ChillChilli_07	|	MeshPart
+16:16:57 --   SUB:	ChillChilli_16	|	MeshPart
+16:16:57 --   SUB:	ChillChilli_09	|	MeshPart
+16:16:57 --   SUB:	ChillChilli_03	|	MeshPart
+16:16:57 --   SUB:	ChillChilli_06	|	MeshPart
+16:16:57 --   SUB:	ChillChilli_17	|	MeshPart
+16:16:57 --   SUB:	ChillChilli_Atlas	|	MeshPart
+16:16:57 --   SUB:	ChillChilli_13	|	MeshPart
+16:16:57 --   SUB:	ChillChilli_02	|	MeshPart
+16:16:57 --   SUB:	ChillChilli_04	|	MeshPart
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	ChillChilli_10	|	MeshPart
+16:16:57 --   SUB:	ChillChilli_11	|	MeshPart
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	ChillChilli_18	|	MeshPart
+16:16:57 --   SUB:	ChillChilli_01	|	MeshPart
+16:16:57 --   SUB:	ChillChilli_15	|	MeshPart
+16:16:57 --   SUB:	ChillChilli_12	|	MeshPart
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	ChillChilli_19	|	MeshPart
+16:16:57 --   SUB:	ChillChilli_05	|	MeshPart
+16:16:57 --   SUB:	ChillChilli_08	|	MeshPart
+16:16:57 -- CHILD:	Gangster Footera	| CLASS:	Model	| PARTS:	40
+16:16:57 --   PIVOT:	898.9534301757812, -32.699378967285156, -130.6830596923828
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	Cube.004	|	MeshPart
+16:16:57 --   SUB:	Cube.003	|	MeshPart
+16:16:57 --   SUB:	Cube.002	|	MeshPart
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 --   SUB:	Cube.054	|	MeshPart
+16:16:57 -- CHILD:	Giftini Spyderini	| CLASS:	Model	| PARTS:	80
+16:16:57 --   PIVOT:	-221.0919189453125, 9.293267250061035, 511.9166564941406
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	Cube.008	|	MeshPart
+16:16:57 --   SUB:	Cube.010	|	MeshPart
+16:16:57 --   SUB:	Cube.012	|	MeshPart
+16:16:57 --   SUB:	Cube.013	|	MeshPart
+16:16:57 --   SUB:	Cube.014	|	MeshPart
+16:16:57 --   SUB:	Cube.015	|	MeshPart
+16:16:57 --   SUB:	Cube.016	|	MeshPart
+16:16:57 --   SUB:	Cube.017	|	MeshPart
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	Cube.002	|	MeshPart
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 --   SUB:	Cube.004	|	MeshPart
+16:16:57 --   SUB:	Cube.006	|	MeshPart
+16:16:57 -- CHILD:	Snowfanto Elefanto	| CLASS:	Model	| PARTS:	141
+16:16:57 --   PIVOT:	65.62310028076172, -5.710992336273193, -39.24714279174805
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	SnowfantoElefanto_26	|	MeshPart
+16:16:57 --   SUB:	SnowfantoElefanto_10	|	MeshPart
+16:16:57 --   SUB:	SnowfantoElefanto_34	|	MeshPart
+16:16:57 --   SUB:	SnowfantoElefanto_30	|	MeshPart
+16:16:57 --   SUB:	SnowfantoElefanto_18	|	MeshPart
+16:16:57 --   SUB:	SnowfantoElefanto_29	|	MeshPart
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	SnowfantoElefanto_20	|	MeshPart
+16:16:57 --   SUB:	SnowfantoElefanto_16	|	MeshPart
+16:16:57 --   SUB:	SnowfantoElefanto_28	|	MeshPart
+16:16:57 --   SUB:	SnowfantoElefanto_08	|	MeshPart
+16:16:57 --   SUB:	SnowfantoElefanto_32	|	MeshPart
+16:16:57 --   SUB:	SnowfantoElefanto_25	|	MeshPart
+16:16:57 --   SUB:	SnowfantoElefanto_31	|	MeshPart
+16:16:57 --   SUB:	SnowfantoElefanto_27	|	MeshPart
+16:16:57 --   SUB:	SnowfantoElefanto_11	|	MeshPart
+16:16:57 --   SUB:	SnowfantoElefanto_14	|	MeshPart
+16:16:57 --   SUB:	SnowfantoElefanto_07	|	MeshPart
+16:16:57 --   SUB:	SnowfantoElefanto_21	|	MeshPart
+16:16:57 --   SUB:	SnowfantoElefanto_05	|	MeshPart
+16:16:57 --   SUB:	SnowfantoElefanto_38	|	MeshPart
+16:16:57 --   SUB:	SnowfantoElefanto_12	|	MeshPart
+16:16:57 --   SUB:	SnowfantoElefanto_36	|	MeshPart
+16:16:57 --   SUB:	SnowfantoElefanto_13	|	MeshPart
+16:16:57 --   SUB:	SnowfantoElefanto_22	|	MeshPart
+16:16:57 --   SUB:	SnowfantoElefanto_Atlas	|	MeshPart
+16:16:57 --   SUB:	SnowfantoElefanto_19	|	MeshPart
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	SnowfantoElefanto_09	|	MeshPart
+16:16:57 --   SUB:	SnowfantoElefanto_15	|	MeshPart
+16:16:57 --   SUB:	SnowfantoElefanto_17	|	MeshPart
+16:16:57 --   SUB:	SnowfantoElefanto_04	|	MeshPart
+16:16:57 --   SUB:	SnowfantoElefanto_33	|	MeshPart
+16:16:57 --   SUB:	SnowfantoElefanto_06	|	MeshPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	SnowfantoElefanto_24	|	MeshPart
+16:16:57 --   SUB:	SnowfantoElefanto_37	|	MeshPart
+16:16:57 --   SUB:	SnowfantoElefanto_01	|	MeshPart
+16:16:57 --   SUB:	SnowfantoElefanto_23	|	MeshPart
+16:16:57 --   SUB:	SnowfantoElefanto_02	|	MeshPart
+16:16:57 --   SUB:	SnowfantoElefanto_35	|	MeshPart
+16:16:57 --   SUB:	SnowfantoElefanto_03	|	MeshPart
+16:16:57 -- CHILD:	Santa Jockey	| CLASS:	Model	| PARTS:	145
+16:16:57 --   PIVOT:	55.75791931152344, -5.7435221672058105, -39.47374725341797
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	SantaJockey_10	|	MeshPart
+16:16:57 --   SUB:	SantaJockey_19	|	MeshPart
+16:16:57 --   SUB:	SantaJockey_17	|	MeshPart
+16:16:57 --   SUB:	SantaJockey_22	|	MeshPart
+16:16:57 --   SUB:	SantaJockey_06	|	MeshPart
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	SantaJockey_26	|	MeshPart
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	SantaJockey_14	|	MeshPart
+16:16:57 --   SUB:	SantaJockey_20	|	MeshPart
+16:16:57 --   SUB:	SantaJockey_16	|	MeshPart
+16:16:57 --   SUB:	SantaJockey_08	|	MeshPart
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	SantaJockey_18	|	MeshPart
+16:16:57 --   SUB:	SantaJockey_Atlas	|	MeshPart
+16:16:57 --   SUB:	SantaJockey_11	|	MeshPart
+16:16:57 --   SUB:	SantaJockey_09	|	MeshPart
+16:16:57 --   SUB:	SantaJockey_03	|	MeshPart
+16:16:57 --   SUB:	SantaJockey_15	|	MeshPart
+16:16:57 --   SUB:	SantaJockey_21	|	MeshPart
+16:16:57 --   SUB:	SantaJockey_23	|	MeshPart
+16:16:57 --   SUB:	SantaJockey_01	|	MeshPart
+16:16:57 --   SUB:	SantaJockey_07	|	MeshPart
+16:16:57 --   SUB:	SantaJockey_13	|	MeshPart
+16:16:57 --   SUB:	SantaJockey_25	|	MeshPart
+16:16:57 --   SUB:	SantaJockey_05	|	MeshPart
+16:16:57 --   SUB:	SantaJockey_24	|	MeshPart
+16:16:57 --   SUB:	SantaJockey_12	|	MeshPart
+16:16:57 --   SUB:	SantaJockey_04	|	MeshPart
+16:16:57 --   SUB:	SantaJockey_02	|	MeshPart
+16:16:57 -- CHILD:	Renito Cabinito	| CLASS:	Model	| PARTS:	140
+16:16:57 --   PIVOT:	47.58258819580078, -5.623661994934082, -39.38212585449219
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	ReindeerCabin_04	|	MeshPart
+16:16:57 --   SUB:	ReindeerCabin_24	|	MeshPart
+16:16:57 --   SUB:	ReindeerCabin_27	|	MeshPart
+16:16:57 --   SUB:	ReindeerCabin_13	|	MeshPart
+16:16:57 --   SUB:	ReindeerCabin_05	|	MeshPart
+16:16:57 --   SUB:	ReindeerCabin_10	|	MeshPart
+16:16:57 --   SUB:	ReindeerCabin_37	|	MeshPart
+16:16:57 --   SUB:	ReindeerCabin_14	|	MeshPart
+16:16:57 --   SUB:	ReindeerCabin_Atlas	|	MeshPart
+16:16:57 --   SUB:	ReindeerCabin_16	|	MeshPart
+16:16:57 --   SUB:	ReindeerCabin_32	|	MeshPart
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	ReindeerCabin_12	|	MeshPart
+16:16:57 --   SUB:	ReindeerCabin_15	|	MeshPart
+16:16:57 --   SUB:	ReindeerCabin_26	|	MeshPart
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	ReindeerCabin_31	|	MeshPart
+16:16:57 --   SUB:	ReindeerCabin_35	|	MeshPart
+16:16:57 --   SUB:	ReindeerCabin_11	|	MeshPart
+16:16:57 --   SUB:	ReindeerCabin_02	|	MeshPart
+16:16:57 --   SUB:	ReindeerCabin_07	|	MeshPart
+16:16:57 --   SUB:	ReindeerCabin_17	|	MeshPart
+16:16:57 --   SUB:	ReindeerCabin_41	|	MeshPart
+16:16:57 --   SUB:	ReindeerCabin_30	|	MeshPart
+16:16:57 --   SUB:	ReindeerCabin_39	|	MeshPart
+16:16:57 --   SUB:	ReindeerCabin_21	|	MeshPart
+16:16:57 --   SUB:	ReindeerCabin_33	|	MeshPart
+16:16:57 --   SUB:	ReindeerCabin_09	|	MeshPart
+16:16:57 --   SUB:	ReindeerCabin_25	|	MeshPart
+16:16:57 --   SUB:	ReindeerCabin_23	|	MeshPart
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	ReindeerCabin_38	|	MeshPart
+16:16:57 --   SUB:	ReindeerCabin_06	|	MeshPart
+16:16:57 --   SUB:	ReindeerCabin_34	|	MeshPart
+16:16:57 --   SUB:	ReindeerCabin_19	|	MeshPart
+16:16:57 --   SUB:	ReindeerCabin_40	|	MeshPart
+16:16:57 --   SUB:	ReindeerCabin_20	|	MeshPart
+16:16:57 --   SUB:	ReindeerCabin_28	|	MeshPart
+16:16:57 --   SUB:	ReindeerCabin_01	|	MeshPart
+16:16:57 --   SUB:	ReindeerCabin_29	|	MeshPart
+16:16:57 --   SUB:	ReindeerCabin_03	|	MeshPart
+16:16:57 --   SUB:	ReindeerCabin_22	|	MeshPart
+16:16:57 --   SUB:	ReindeerCabin_36	|	MeshPart
+16:16:57 --   SUB:	ReindeerCabin_08	|	MeshPart
+16:16:57 --   SUB:	ReindeerCabin_18	|	MeshPart
+16:16:57 -- CHILD:	Jolletti Tualetti	| CLASS:	Model	| PARTS:	112
+16:16:57 --   PIVOT:	38.48649978637695, -5.578312397003174, -40.565101623535156
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	JollettiTualetti_06	|	MeshPart
+16:16:57 --   SUB:	JollettiTualetti_08	|	MeshPart
+16:16:57 --   SUB:	JollettiTualetti_01	|	MeshPart
+16:16:57 --   SUB:	JollettiTualetti_22	|	MeshPart
+16:16:57 --   SUB:	JollettiTualetti_20	|	MeshPart
+16:16:57 --   SUB:	JollettiTualetti_23	|	MeshPart
+16:16:57 --   SUB:	JollettiTualetti_15	|	MeshPart
+16:16:57 --   SUB:	JollettiTualetti_03	|	MeshPart
+16:16:57 --   SUB:	JollettiTualetti_10	|	MeshPart
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	JollettiTualetti_16	|	MeshPart
+16:16:57 --   SUB:	JollettiTualetti_04	|	MeshPart
+16:16:57 --   SUB:	JollettiTualetti_21	|	MeshPart
+16:16:57 --   SUB:	JollettiTualetti_Atlas	|	MeshPart
+16:16:57 --   SUB:	JollettiTualetti_09	|	MeshPart
+16:16:57 --   SUB:	JollettiTualetti_14	|	MeshPart
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	JollettiTualetti_19	|	MeshPart
+16:16:57 --   SUB:	JollettiTualetti_11	|	MeshPart
+16:16:57 --   SUB:	JollettiTualetti_18	|	MeshPart
+16:16:57 --   SUB:	JollettiTualetti_12	|	MeshPart
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	JollettiTualetti_05	|	MeshPart
+16:16:57 --   SUB:	JollettiTualetti_13	|	MeshPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	JollettiTualetti_17	|	MeshPart
+16:16:57 --   SUB:	JollettiTualetti_07	|	MeshPart
+16:16:57 --   SUB:	JollettiTualetti_02	|	MeshPart
+16:16:57 -- CHILD:	Festivora	| CLASS:	Model	| PARTS:	280
+16:16:57 --   PIVOT:	17.40865135192871, -8.082086563110352, -40.143863677978516
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	ChristmasOrchidox_29	|	MeshPart
+16:16:57 --   SUB:	ChristmasOrchidox_20	|	MeshPart
+16:16:57 --   SUB:	ChristmasOrchidox_01	|	MeshPart
+16:16:57 --   SUB:	ChristmasOrchidox_25	|	MeshPart
+16:16:57 --   SUB:	ChristmasOrchidox_26	|	MeshPart
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	ChristmasOrchidox_15	|	MeshPart
+16:16:57 --   SUB:	ChristmasOrchidox_11	|	MeshPart
+16:16:57 --   SUB:	ChristmasOrchidox_12	|	MeshPart
+16:16:57 --   SUB:	ChristmasOrchidox_19	|	MeshPart
+16:16:57 --   SUB:	ChristmasOrchidox_07	|	MeshPart
+16:16:57 --   SUB:	ChristmasOrchidox_05	|	MeshPart
+16:16:57 --   SUB:	ChristmasOrchidox_22	|	MeshPart
+16:16:57 --   SUB:	ChristmasOrchidox_04	|	MeshPart
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	ChristmasOrchidox_18	|	MeshPart
+16:16:57 --   SUB:	ChristmasOrchidox_Atlas	|	MeshPart
+16:16:57 --   SUB:	ChristmasOrchidox_02	|	MeshPart
+16:16:57 --   SUB:	ChristmasOrchidox_14	|	MeshPart
+16:16:57 --   SUB:	ChristmasOrchidox_23	|	MeshPart
+16:16:57 --   SUB:	ChristmasOrchidox_08	|	MeshPart
+16:16:57 --   SUB:	ChristmasOrchidox_13	|	MeshPart
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	ChristmasOrchidox_17	|	MeshPart
+16:16:57 --   SUB:	ChristmasOrchidox_30	|	MeshPart
+16:16:57 --   SUB:	ChristmasOrchidox_16	|	MeshPart
+16:16:57 --   SUB:	ChristmasOrchidox_24	|	MeshPart
+16:16:57 --   SUB:	ChristmasOrchidox_09	|	MeshPart
+16:16:57 --   SUB:	ChristmasOrchidox_27	|	MeshPart
+16:16:57 --   SUB:	ChristmasOrchidox_06	|	MeshPart
+16:16:57 --   SUB:	ChristmasOrchidox_21	|	MeshPart
+16:16:57 --   SUB:	ChristmasOrchidox_28	|	MeshPart
+16:16:57 --   SUB:	ChristmasOrchidox_10	|	MeshPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	ChristmasOrchidox_03	|	MeshPart
+16:16:57 -- CHILD:	Rudoledon	| CLASS:	Model	| PARTS:	99
+16:16:57 --   PIVOT:	-51.00336837768555, 0.25838613510131836, -232.0976104736328
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	TralaledonReindeer_01	|	MeshPart
+16:16:57 --   SUB:	TralaledonReindeer_05	|	MeshPart
+16:16:57 --   SUB:	TralaledonReindeer_14	|	MeshPart
+16:16:57 --   SUB:	TralaledonReindeer_04	|	MeshPart
+16:16:57 --   SUB:	TralaledonReindeer_19	|	MeshPart
+16:16:57 --   SUB:	TralaledonReindeer_08	|	MeshPart
+16:16:57 --   SUB:	TralaledonReindeer_11	|	MeshPart
+16:16:57 --   SUB:	TralaledonReindeer_13	|	MeshPart
+16:16:57 --   SUB:	TralaledonReindeer_03	|	MeshPart
+16:16:57 --   SUB:	TralaledonReindeer_20	|	MeshPart
+16:16:57 --   SUB:	TralaledonReindeer_16	|	MeshPart
+16:16:57 --   SUB:	TralaledonReindeer_07	|	MeshPart
+16:16:57 --   SUB:	TralaledonReindeer_10	|	MeshPart
+16:16:57 --   SUB:	TralaledonReindeer_18	|	MeshPart
+16:16:57 --   SUB:	TralaledonReindeer_15	|	MeshPart
+16:16:57 --   SUB:	TralaledonReindeer_12	|	MeshPart
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	TralaledonReindeer_Atlas	|	MeshPart
+16:16:57 --   SUB:	TralaledonReindeer_17	|	MeshPart
+16:16:57 --   SUB:	TralaledonReindeer_06	|	MeshPart
+16:16:57 --   SUB:	TralaledonReindeer_09	|	MeshPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	TralaledonReindeer_02	|	MeshPart
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 -- CHILD:	Tric Trac Baraboom	| CLASS:	Model	| PARTS:	58
+16:16:57 --   PIVOT:	10858.5029296875, -12045.775390625, 2030.757568359375
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	Cube.005	|	MeshPart
+16:16:57 --   SUB:	Plane.001	|	MeshPart
+16:16:57 --   SUB:	Cube.006	|	MeshPart
+16:16:57 --   SUB:	Cube	|	MeshPart
+16:16:57 --   SUB:	Cube.003	|	MeshPart
+16:16:57 --   SUB:	Cube.002	|	MeshPart
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 --   SUB:	Cube.008	|	MeshPart
+16:16:57 -- CHILD:	Capitano Moby	| CLASS:	Model	| PARTS:	82
+16:16:57 --   PIVOT:	9308.65625, -12044.103515625, 2350.675537109375
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 --   SUB:	Cube9	|	MeshPart
+16:16:57 --   SUB:	Cube11	|	MeshPart
+16:16:57 --   SUB:	Cube5	|	MeshPart
+16:16:57 --   SUB:	Cube1	|	MeshPart
+16:16:57 --   SUB:	Cube7	|	MeshPart
+16:16:57 --   SUB:	Cube6	|	MeshPart
+16:16:57 --   SUB:	Cube10	|	MeshPart
+16:16:57 --   SUB:	Cube8	|	MeshPart
+16:16:57 --   SUB:	Cube4	|	MeshPart
+16:16:57 --   SUB:	Cube12	|	MeshPart
+16:16:57 --   SUB:	Cube13	|	MeshPart
+16:16:57 --   SUB:	Cube2	|	MeshPart
+16:16:57 --   SUB:	Cube3	|	MeshPart
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 -- CHILD:	Bambini Crostini	| CLASS:	Model	| PARTS:	77
+16:16:57 --   PIVOT:	7563.37548828125, -12028.763671875, 1785.6710205078125
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	Cube.002	|	MeshPart
+16:16:57 --   SUB:	Cube.014	|	MeshPart
+16:16:57 --   SUB:	Cube.010	|	MeshPart
+16:16:57 --   SUB:	Cube.020	|	MeshPart
+16:16:57 --   SUB:	Cube	|	MeshPart
+16:16:57 --   SUB:	Cube.004	|	MeshPart
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 -- CHILD:	Bandito Bobritto	| CLASS:	Model	| PARTS:	59
+16:16:57 --   PIVOT:	656.86474609375, -24.24542236328125, -128.22421264648438
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	Cube.023	|	MeshPart
+16:16:57 --   SUB:	Cube.022	|	MeshPart
+16:16:57 --   SUB:	Cube.017	|	MeshPart
+16:16:57 --   SUB:	Cube.014	|	MeshPart
+16:16:57 --   SUB:	Cube.009	|	MeshPart
+16:16:57 --   SUB:	Cube.003	|	MeshPart
+16:16:57 --   SUB:	Cube.002	|	MeshPart
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 -- CHILD:	Svinina Bombardino	| CLASS:	Model	| PARTS:	51
+16:16:57 --   PIVOT:	561.1290283203125, -24.57524299621582, -131.5574188232422
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	Cube.002	|	MeshPart
+16:16:57 --   SUB:	Cube.005	|	MeshPart
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 --   SUB:	Cube.004	|	MeshPart
+16:16:57 --   SUB:	Cube	|	MeshPart
+16:16:57 -- CHILD:	Pipi Potato	| CLASS:	Model	| PARTS:	54
+16:16:57 --   PIVOT:	-150.82196044921875, -5.58985710144043, -47.18083572387695
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	Sphere	|	MeshPart
+16:16:57 --   SUB:	Plane.009	|	MeshPart
+16:16:57 --   SUB:	Plane.008	|	MeshPart
+16:16:57 --   SUB:	Cube.014	|	MeshPart
+16:16:57 --   SUB:	Cube.008	|	MeshPart
+16:16:57 --   SUB:	Cube.002	|	MeshPart
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 -- CHILD:	Trippi Troppi	| CLASS:	Model	| PARTS:	47
+16:16:57 --   PIVOT:	826.8651733398438, -3.2664952278137207, -131.1967010498047
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	trippitroppi.003	|	MeshPart
+16:16:57 --   SUB:	trippitroppi.001	|	MeshPart
+16:16:57 --   SUB:	trippitroppi	|	MeshPart
+16:16:57 -- CHILD:	Tim Cheese	| CLASS:	Model	| PARTS:	51
+16:16:57 --   PIVOT:	860.6182250976562, -40.850467681884766, -131.66270446777344
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	Cube.006	|	MeshPart
+16:16:57 --   SUB:	Cube.005	|	MeshPart
+16:16:57 --   SUB:	Cube.004	|	MeshPart
+16:16:57 --   SUB:	Cube.003	|	MeshPart
+16:16:57 --   SUB:	Cube.002	|	MeshPart
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 --   SUB:	Cube.030	|	MeshPart
+16:16:57 -- CHILD:	Noobini Pizzanini	| CLASS:	Model	| PARTS:	34
+16:16:57 --   PIVOT:	-246.812255859375, 149.4176025390625, 360.1529235839844
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 --   SUB:	Cube	|	MeshPart
+16:16:57 -- CHILD:	Avocadini Antilopini	| CLASS:	Model	| PARTS:	62
+16:16:57 --   PIVOT:	13.625541687011719, -3.6157009601593018, -52.818443298339844
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 --   SUB:	Cube.024	|	MeshPart
+16:16:57 --   SUB:	Cube.021	|	MeshPart
+16:16:57 --   SUB:	Cube.019	|	MeshPart
+16:16:57 --   SUB:	Cube.013	|	MeshPart
+16:16:57 --   SUB:	Cube.002	|	MeshPart
+16:16:57 --   SUB:	Sphere	|	MeshPart
+16:16:57 --   SUB:	Cube	|	MeshPart
+16:16:57 -- CHILD:	Lirilì Larilà	| CLASS:	Model	| PARTS:	49
+16:16:57 --   PIVOT:	815.7974243164062, -40.34809112548828, -132.32273864746094
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	Cube.005	|	MeshPart
+16:16:57 --   SUB:	Cube.004	|	MeshPart
+16:16:57 --   SUB:	Cube.003	|	MeshPart
+16:16:57 --   SUB:	Cube.002	|	MeshPart
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 --   SUB:	Cube.031	|	MeshPart
+16:16:57 -- CHILD:	Chef Crabracadabra	| CLASS:	Model	| PARTS:	98
+16:16:57 --   PIVOT:	779.2380981445312, -27.911930084228516, -145.32098388671875
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 --   SUB:	Cube.004	|	MeshPart
+16:16:57 --   SUB:	Cube.002	|	MeshPart
+16:16:57 --   SUB:	Cube	|	MeshPart
+16:16:57 -- CHILD:	Ketupat Kepat	| CLASS:	Model	| PARTS:	85
+16:16:57 --   PIVOT:	-151.81704711914062, -9.922603607177734, -46.9702262878418
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	Cube.010	|	MeshPart
+16:16:57 --   SUB:	Plane.003	|	MeshPart
+16:16:57 --   SUB:	Cube.007	|	MeshPart
+16:16:57 --   SUB:	Cube.005	|	MeshPart
+16:16:57 --   SUB:	Cube.006	|	MeshPart
+16:16:57 --   SUB:	Cube.002	|	MeshPart
+16:16:57 --   SUB:	Cube	|	MeshPart
+16:16:57 -- CHILD:	Ketchuru and Musturu	| CLASS:	Model	| PARTS:	119
+16:16:57 --   PIVOT:	-120.5038070678711, 3.7009432315826416, 70.30654907226562
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	Cube.002	|	MeshPart
+16:16:57 --   SUB:	Cube.022	|	MeshPart
+16:16:57 --   SUB:	Cube.007	|	MeshPart
+16:16:57 --   SUB:	Cube.025	|	MeshPart
+16:16:57 --   SUB:	Cube.018	|	MeshPart
+16:16:57 --   SUB:	Cube.023	|	MeshPart
+16:16:57 --   SUB:	Cube.015	|	MeshPart
+16:16:57 --   SUB:	Cylinder.001	|	MeshPart
+16:16:57 --   SUB:	Cylinder.004	|	MeshPart
+16:16:57 --   SUB:	Cylinder.003	|	MeshPart
+16:16:57 --   SUB:	Cylinder.002	|	MeshPart
+16:16:57 --   SUB:	Cylinder	|	MeshPart
+16:16:57 --   SUB:	Cube.006	|	MeshPart
+16:16:57 --   SUB:	Cylinder.008	|	MeshPart
+16:16:57 --   SUB:	Cylinder.007	|	MeshPart
+16:16:57 --   SUB:	Cube.019	|	MeshPart
+16:16:57 --   SUB:	Cylinder.006	|	MeshPart
+16:16:57 -- CHILD:	Ketchuru and Musturu	| CLASS:	Folder	| PARTS:	1
+16:16:57 --   SUB:	10BAttachment	|	Attachment
+16:16:57 -- CHILD:	Bananita Dolphinita	| CLASS:	Model	| PARTS:	69
+16:16:57 --   PIVOT:	5620.4404296875, -12015.5283203125, 1725.8115234375
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	Cube.003	|	MeshPart
+16:16:57 --   SUB:	Cube.002	|	MeshPart
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 --   SUB:	Cube.015	|	MeshPart
+16:16:57 -- CHILD:	Cappuccino Assassino	| CLASS:	Model	| PARTS:	51
+16:16:57 --   PIVOT:	-674.4586791992188, -11.156011581420898, 96.92228698730469
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	Cube.006	|	MeshPart
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 --   SUB:	Cube.004	|	MeshPart
+16:16:57 --   SUB:	Cube.003	|	MeshPart
+16:16:57 --   SUB:	Cube.005	|	MeshPart
+16:16:57 --   SUB:	Cube.008	|	MeshPart
+16:16:57 --   SUB:	Cube.002	|	MeshPart
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 -- CHILD:	Boneca Ambalabu	| CLASS:	Model	| PARTS:	46
+16:16:57 --   PIVOT:	908.3882446289062, -28.490028381347656, -130.16270446777344
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	Cube.004	|	MeshPart
+16:16:57 --   SUB:	Cube.003	|	MeshPart
+16:16:57 --   SUB:	Cube.002	|	MeshPart
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 --   SUB:	Cube	|	MeshPart
+16:16:57 -- CHILD:	Pipi Kiwi	| CLASS:	Model	| PARTS:	67
+16:16:57 --   PIVOT:	489.72882080078125, -32.68800354003906, -143.98001098632812
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	Sphere.001	|	MeshPart
+16:16:57 --   SUB:	Cube.007	|	MeshPart
+16:16:57 --   SUB:	Cube.008	|	MeshPart
+16:16:57 --   SUB:	Cube.005	|	MeshPart
+16:16:57 --   SUB:	Cube.011	|	MeshPart
+16:16:57 --   SUB:	Cube.004	|	MeshPart
+16:16:57 --   SUB:	Cube.030	|	MeshPart
+16:16:57 --   SUB:	Cube.002	|	MeshPart
+16:16:57 --   SUB:	Sphere	|	MeshPart
+16:16:57 -- CHILD:	Brr Brr Patapim	| CLASS:	Model	| PARTS:	58
+16:16:57 --   PIVOT:	928.3884887695312, -29.95470428466797, -129.89297485351562
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	Plane.006	|	MeshPart
+16:16:57 --   SUB:	Plane.005	|	MeshPart
+16:16:57 --   SUB:	Plane.004	|	MeshPart
+16:16:57 --   SUB:	Plane.003	|	MeshPart
+16:16:57 --   SUB:	Plane.002	|	MeshPart
+16:16:57 --   SUB:	Plane.001	|	MeshPart
+16:16:57 -- CHILD:	Cacto Hipopotamo	| CLASS:	Model	| PARTS:	46
+16:16:57 --   PIVOT:	1011.8674926757812, -20.408369064331055, 360.25567626953125
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	Plane.004	|	MeshPart
+16:16:57 --   SUB:	Plane.003	|	MeshPart
+16:16:57 --   SUB:	Plane.002	|	MeshPart
+16:16:57 --   SUB:	Cube.003	|	MeshPart
+16:16:57 --   SUB:	Cube.002	|	MeshPart
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 --   SUB:	Plane.001	|	MeshPart
+16:16:57 --   SUB:	Cube	|	MeshPart
+16:16:57 -- CHILD:	Salamino Penguino	| CLASS:	Model	| PARTS:	48
+16:16:57 --   PIVOT:	380.5222473144531, -11979.82421875, 1449.156005859375
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	Plane.001	|	MeshPart
+16:16:57 --   SUB:	Cube.010	|	MeshPart
+16:16:57 --   SUB:	Cube.009	|	MeshPart
+16:16:57 --   SUB:	Cube.008	|	MeshPart
+16:16:57 --   SUB:	Cube.006	|	MeshPart
+16:16:57 --   SUB:	Cube.005	|	MeshPart
+16:16:57 -- CHILD:	Glorbo Fruttodrillo	| CLASS:	Model	| PARTS:	55
+16:16:57 --   PIVOT:	11.168000221252441, -3.613999128341675, -72.43099975585938
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	Borbardillo.005	|	MeshPart
+16:16:57 --   SUB:	Cube.002	|	MeshPart
+16:16:57 --   SUB:	Sphere.001	|	MeshPart
+16:16:57 --   SUB:	Borbardillo.003	|	MeshPart
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 --   SUB:	Borbardillo.004	|	MeshPart
+16:16:57 --   SUB:	Borbardillo.002	|	MeshPart
+16:16:57 --   SUB:	Sphere	|	MeshPart
+16:16:57 --   SUB:	Borbardillo.001	|	MeshPart
+16:16:57 -- CHILD:	Cavallo Virtuoso	| CLASS:	Model	| PARTS:	48
+16:16:57 --   PIVOT:	827.3002319335938, 149.1023712158203, -62.76585388183594
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	Cube.003	|	MeshPart
+16:16:57 --   SUB:	Cube	|	MeshPart
+16:16:57 -- CHILD:	Burbaloni Loliloli	| CLASS:	Model	| PARTS:	58
+16:16:57 --   PIVOT:	3788.51220703125, -11999.419921875, 1666.5997314453125
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	Cube.004	|	MeshPart
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 --   SUB:	Cube.012	|	MeshPart
+16:16:57 --   SUB:	Sphere	|	MeshPart
+16:16:57 --   SUB:	Cube.015	|	MeshPart
+16:16:57 --   SUB:	Sphere.002	|	MeshPart
+16:16:57 --   SUB:	Sphere.001	|	MeshPart
+16:16:57 -- CHILD:	Perochello Lemonchello	| CLASS:	Model	| PARTS:	47
+16:16:57 --   PIVOT:	-152.998291015625, -0.07555842399597168, -945.2496948242188
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 --   SUB:	Cube.008	|	MeshPart
+16:16:57 --   SUB:	Sphere.001	|	MeshPart
+16:16:57 --   SUB:	Cube.007	|	MeshPart
+16:16:57 -- CHILD:	Lerulerulerule	| CLASS:	Model	| PARTS:	77
+16:16:57 --   PIVOT:	-148.4442901611328, -7.757207870483398, -40.85909652709961
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	AnimationController
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	Cube.004	|	MeshPart
+16:16:57 --   SUB:	Cube.009	|	MeshPart
+16:16:57 --   SUB:	Cube.024	|	MeshPart
+16:16:57 --   SUB:	Cube.011	|	MeshPart
+16:16:57 --   SUB:	Cube.010	|	MeshPart
+16:16:57 --   SUB:	Cube.008	|	MeshPart
+16:16:57 --   SUB:	Cylinder.002	|	MeshPart
+16:16:57 --   SUB:	Cube.007	|	MeshPart
+16:16:57 --   SUB:	Cylinder	|	MeshPart
+16:16:57 --   SUB:	Cube.005	|	MeshPart
+16:16:57 --   SUB:	Cube.021	|	MeshPart
+16:16:57 --   SUB:	Cube.019	|	MeshPart
+16:16:57 --   SUB:	Cube.020	|	MeshPart
+16:16:57 --   SUB:	Cube.018	|	MeshPart
+16:16:57 -- 
+==========	Workspace.AdventCalendar.Brainrots	==========
+16:16:57 -- CHILD:	Griffin	| CLASS:	Model	| PARTS:	90
+16:16:57 --   PIVOT:	-386.7866516113281, -6.807958602905273, 15.781004905700684
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	Cube8	|	MeshPart
+16:16:57 --   SUB:	Cube3	|	MeshPart
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	Cube2	|	MeshPart
+16:16:57 --   SUB:	Cube5	|	MeshPart
+16:16:57 --   SUB:	Cube12	|	MeshPart
+16:16:57 --   SUB:	Cube7	|	MeshPart
+16:16:57 --   SUB:	Cube6	|	MeshPart
+16:16:57 --   SUB:	Cube9	|	MeshPart
+16:16:57 --   SUB:	Cube11	|	MeshPart
+16:16:57 --   SUB:	Cube10	|	MeshPart
+16:16:57 --   SUB:	Cube13	|	MeshPart
+16:16:57 --   SUB:	Cube14	|	MeshPart
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	Cube15	|	MeshPart
+16:16:57 --   SUB:	AnimationController	|	Humanoid
+16:16:57 --   SUB:	Cube4	|	MeshPart
+16:16:57 --   SUB:	Cube1	|	MeshPart
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 -- CHILD:	Meowl	| CLASS:	Model	| PARTS:	81
+16:16:57 --   PIVOT:	-383.0550537109375, -2.3657240867614746, 20.69321060180664
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	Cube1	|	MeshPart
+16:16:57 --   SUB:	Cube3	|	MeshPart
+16:16:57 --   SUB:	Cube2	|	MeshPart
+16:16:57 --   SUB:	Cube13	|	MeshPart
+16:16:57 --   SUB:	Cube4	|	MeshPart
+16:16:57 --   SUB:	Cube10	|	MeshPart
+16:16:57 --   SUB:	Cube11	|	MeshPart
+16:16:57 --   SUB:	Cube8	|	MeshPart
+16:16:57 --   SUB:	Cube7	|	MeshPart
+16:16:57 --   SUB:	Cube9	|	MeshPart
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 --   SUB:	Cube12	|	MeshPart
+16:16:57 --   SUB:	Cube6	|	MeshPart
+16:16:57 --   SUB:	Cube5	|	MeshPart
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	AnimationController	|	Humanoid
+16:16:57 -- CHILD:	Strawberry Elephant	| CLASS:	Model	| PARTS:	117
+16:16:57 --   PIVOT:	-384.0835266113281, 0.7413533926010132, 13.959208488464355
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	Cube.004	|	MeshPart
+16:16:57 --   SUB:	Cube.014	|	MeshPart
+16:16:57 --   SUB:	Cube.008	|	MeshPart
+16:16:57 --   SUB:	Cube.027	|	MeshPart
+16:16:57 --   SUB:	Cube.002	|	MeshPart
+16:16:57 --   SUB:	Cube.007	|	MeshPart
+16:16:57 --   SUB:	Cube.030	|	MeshPart
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	AnimationController	|	Humanoid
+16:16:57 --   SUB:	Cube.005	|	MeshPart
+16:16:57 --   SUB:	Cube.006	|	MeshPart
+16:16:57 -- CHILD:	Los Combinasionas	| CLASS:	Model	| PARTS:	143
+16:16:57 --   PIVOT:	-378.26416015625, 9.32630443572998, 11.984457015991211
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	Cube.021	|	MeshPart
+16:16:57 --   SUB:	Cube.024	|	MeshPart
+16:16:57 --   SUB:	Torus.002	|	MeshPart
+16:16:57 --   SUB:	Cube	|	MeshPart
+16:16:57 --   SUB:	Cube.031	|	MeshPart
+16:16:57 --   SUB:	Cube.008	|	MeshPart
+16:16:57 --   SUB:	Cube.002	|	MeshPart
+16:16:57 --   SUB:	Cube.059	|	MeshPart
+16:16:57 --   SUB:	Cylinder.008	|	MeshPart
+16:16:57 --   SUB:	Cube.039	|	MeshPart
+16:16:57 --   SUB:	Cube.041	|	MeshPart
+16:16:57 --   SUB:	AnimationController	|	Humanoid
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	VfxInstance	|	Part
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 --   SUB:	Torus.001	|	MeshPart
+16:16:57 --   SUB:	Cube.003	|	MeshPart
+16:16:57 -- CHILD:	Headless Horseman	| CLASS:	Model	| PARTS:	109
+16:16:57 --   PIVOT:	-377.7122497558594, 8.869956016540527, 18.572031021118164
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	Cube20	|	MeshPart
+16:16:57 --   SUB:	Cube6	|	MeshPart
+16:16:57 --   SUB:	Cube10	|	MeshPart
+16:16:57 --   SUB:	Cube1	|	MeshPart
+16:16:57 --   SUB:	Cube11	|	MeshPart
+16:16:57 --   SUB:	Cube19	|	MeshPart
+16:16:57 --   SUB:	Cube13	|	MeshPart
+16:16:57 --   SUB:	Cube3	|	MeshPart
+16:16:57 --   SUB:	AnimationController	|	Humanoid
+16:16:57 --   SUB:	Cube7	|	MeshPart
+16:16:57 --   SUB:	Cube17	|	MeshPart
+16:16:57 --   SUB:	Cube16	|	MeshPart
+16:16:57 --   SUB:	Cube2	|	MeshPart
+16:16:57 --   SUB:	Cube4	|	MeshPart
+16:16:57 --   SUB:	Cube5	|	MeshPart
+16:16:57 --   SUB:	Cube15	|	MeshPart
+16:16:57 --   SUB:	Cube12	|	MeshPart
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	Cube8	|	MeshPart
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 --   SUB:	Cube14	|	MeshPart
+16:16:57 --   SUB:	Cube9	|	MeshPart
+16:16:57 --   SUB:	Cube18	|	MeshPart
+16:16:57 -- CHILD:	Kitsune	| CLASS:	Model	| PARTS:	113
+16:16:57 --   PIVOT:	-378.4719543457031, -6.942661285400391, 23.428531646728516
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	Kitsune_08	|	MeshPart
+16:16:57 --   SUB:	Kitsune_Atlas	|	MeshPart
+16:16:57 --   SUB:	Kitsune_03	|	MeshPart
+16:16:57 --   SUB:	AnimationController	|	Humanoid
+16:16:57 --   SUB:	Kitsune_09	|	MeshPart
+16:16:57 --   SUB:	Kitsune_01	|	MeshPart
+16:16:57 --   SUB:	Kitsune_02	|	MeshPart
+16:16:57 --   SUB:	Kitsune_05	|	MeshPart
+16:16:57 --   SUB:	Kitsune_06	|	MeshPart
+16:16:57 --   SUB:	Kitsune_04	|	MeshPart
+16:16:57 --   SUB:	Kitsune_07	|	MeshPart
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 -- CHILD:	John Pork	| CLASS:	Model	| PARTS:	130
+16:16:57 --   PIVOT:	-381.00982666015625, -5.3316473960876465, 9.255311965942383
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	Cube26	|	MeshPart
+16:16:57 --   SUB:	Cube25	|	MeshPart
+16:16:57 --   SUB:	Cube30	|	MeshPart
+16:16:57 --   SUB:	Cube28	|	MeshPart
+16:16:57 --   SUB:	Cube19	|	MeshPart
+16:16:57 --   SUB:	Cube24	|	MeshPart
+16:16:57 --   SUB:	Cube29	|	MeshPart
+16:16:57 --   SUB:	Cube27	|	MeshPart
+16:16:57 --   SUB:	Cube18	|	MeshPart
+16:16:57 --   SUB:	Cube23	|	MeshPart
+16:16:57 --   SUB:	Cube22	|	MeshPart
+16:16:57 --   SUB:	Cube20	|	MeshPart
+16:16:57 --   SUB:	Cube21	|	MeshPart
+16:16:57 --   SUB:	Cube.002	|	MeshPart
+16:16:57 --   SUB:	Cube1	|	MeshPart
+16:16:57 --   SUB:	Cube31	|	MeshPart
+16:16:57 --   SUB:	Cube3	|	MeshPart
+16:16:57 --   SUB:	Cube4	|	MeshPart
+16:16:57 --   SUB:	Cube5	|	MeshPart
+16:16:57 --   SUB:	Cube17	|	MeshPart
+16:16:57 --   SUB:	Cube8	|	MeshPart
+16:16:57 --   SUB:	Cube9	|	MeshPart
+16:16:57 --   SUB:	Cube10	|	MeshPart
+16:16:57 --   SUB:	Cube2	|	MeshPart
+16:16:57 --   SUB:	AnimationController	|	Humanoid
+16:16:57 --   SUB:	Cube12	|	MeshPart
+16:16:57 --   SUB:	Cube13	|	MeshPart
+16:16:57 --   SUB:	Cube14	|	MeshPart
+16:16:57 --   SUB:	Cube7	|	MeshPart
+16:16:57 --   SUB:	Cube11	|	MeshPart
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	Cube15	|	MeshPart
+16:16:57 --   SUB:	Cube16	|	MeshPart
+16:16:57 -- CHILD:	Phoenix	| CLASS:	Model	| PARTS:	96
+16:16:57 --   PIVOT:	-372.36248779296875, -1.8951865434646606, 15.648445129394531
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	Humanoid
+16:16:57 --   SUB:	Cube4	|	MeshPart
+16:16:57 --   SUB:	Cube5	|	MeshPart
+16:16:57 --   SUB:	Cube1	|	MeshPart
+16:16:57 --   SUB:	Cube8	|	MeshPart
+16:16:57 --   SUB:	Cube9	|	MeshPart
+16:16:57 --   SUB:	Cube2	|	MeshPart
+16:16:57 --   SUB:	Cube3	|	MeshPart
+16:16:57 --   SUB:	Cube12	|	MeshPart
+16:16:57 --   SUB:	eyes	|	MeshPart
+16:16:57 --   SUB:	Cube6	|	MeshPart
+16:16:57 --   SUB:	Cube7	|	MeshPart
+16:16:57 --   SUB:	Cube10	|	MeshPart
+16:16:57 --   SUB:	Cube11	|	MeshPart
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 -- CHILD:	Dragon Skeletonini	| CLASS:	Model	| PARTS:	126
+16:16:57 --   PIVOT:	-381.5051574707031, 4.367877006530762, 12.807735443115234
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	Humanoid
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 --   SUB:	Cube.004	|	MeshPart
+16:16:57 --   SUB:	Cube.007	|	MeshPart
+16:16:57 --   SUB:	Cube.005	|	MeshPart
+16:16:57 --   SUB:	Cube.002	|	MeshPart
+16:16:57 --   SUB:	Cube.003	|	MeshPart
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	Cube.006	|	MeshPart
+16:16:57 --   SUB:	Cube.008	|	MeshPart
+16:16:57 -- CHILD:	Los Dragons	| CLASS:	Model	| PARTS:	202
+16:16:57 --   PIVOT:	-378.6245422363281, 5.511684417724609, 19.9704647064209
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	Cube26	|	MeshPart
+16:16:57 --   SUB:	AnimationController	|	Humanoid
+16:16:57 --   SUB:	Cube3	|	MeshPart
+16:16:57 --   SUB:	Cube4	|	MeshPart
+16:16:57 --   SUB:	Cube5	|	MeshPart
+16:16:57 --   SUB:	Cube6	|	MeshPart
+16:16:57 --   SUB:	Cube8	|	MeshPart
+16:16:57 --   SUB:	Cube2	|	MeshPart
+16:16:57 --   SUB:	Cube1	|	MeshPart
+16:16:57 --   SUB:	Cube23	|	MeshPart
+16:16:57 --   SUB:	Cube.001	|	MeshPart
+16:16:57 --   SUB:	Cube21	|	MeshPart
+16:16:57 --   SUB:	Cube24	|	MeshPart
+16:16:57 --   SUB:	Cube19	|	MeshPart
+16:16:57 --   SUB:	Cube22	|	MeshPart
+16:16:57 --   SUB:	Cube17	|	MeshPart
+16:16:57 --   SUB:	Cube20	|	MeshPart
+16:16:57 --   SUB:	Cube15	|	MeshPart
+16:16:57 --   SUB:	Cube18	|	MeshPart
+16:16:57 --   SUB:	Cube13	|	MeshPart
+16:16:57 --   SUB:	Cube16	|	MeshPart
+16:16:57 --   SUB:	Cube11	|	MeshPart
+16:16:57 --   SUB:	Cube14	|	MeshPart
+16:16:57 --   SUB:	Cube9	|	MeshPart
+16:16:57 --   SUB:	Cube12	|	MeshPart
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	Cube7	|	MeshPart
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 --   SUB:	Cube10	|	MeshPart
+16:16:57 --   SUB:	Cube36	|	MeshPart
+16:16:57 --   SUB:	Cube37	|	MeshPart
+16:16:57 --   SUB:	Cube32	|	MeshPart
+16:16:57 --   SUB:	Cube33	|	MeshPart
+16:16:57 --   SUB:	Cube35	|	MeshPart
+16:16:57 --   SUB:	Cube34	|	MeshPart
+16:16:57 --   SUB:	Cube29	|	MeshPart
+16:16:57 --   SUB:	Cube28	|	MeshPart
+16:16:57 --   SUB:	Cube31	|	MeshPart
+16:16:57 --   SUB:	Cube30	|	MeshPart
+16:16:57 --   SUB:	Cube25	|	MeshPart
+16:16:57 --   SUB:	Cube27	|	MeshPart
+16:16:57 -- CHILD:	Sammyni Bros	| CLASS:	Model	| PARTS:	108
+16:16:57 --   PIVOT:	-376.643310546875, 1.138679027557373, 21.291664123535156
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	AnimationController	|	Humanoid
+16:16:57 --   SUB:	SammyniBros_13	|	MeshPart
+16:16:57 --   SUB:	SammyniBros_07	|	MeshPart
+16:16:57 --   SUB:	SammyniBros_03	|	MeshPart
+16:16:57 --   SUB:	SammyniBros_06	|	MeshPart
+16:16:57 --   SUB:	SammyniBros_04	|	MeshPart
+16:16:57 --   SUB:	SammyniBros_12	|	MeshPart
+16:16:57 --   SUB:	SammyniBros_05	|	MeshPart
+16:16:57 --   SUB:	SammyniBros_15	|	MeshPart
+16:16:57 --   SUB:	SammyniBros_11	|	MeshPart
+16:16:57 --   SUB:	SammyniBros_01	|	MeshPart
+16:16:57 --   SUB:	SammyniBros_10	|	MeshPart
+16:16:57 --   SUB:	SammyniBros_14	|	MeshPart
+16:16:57 --   SUB:	SammyniBros_09	|	MeshPart
+16:16:57 --   SUB:	SammyniBros_Atlas	|	MeshPart
+16:16:57 --   SUB:	SammyniBros_08	|	MeshPart
+16:16:57 --   SUB:	SammyniBros_02	|	MeshPart
+16:16:57 --   SUB:	SammyniBros_16	|	MeshPart
+16:16:57 --   SUB:	SammyniBros_17	|	MeshPart
+16:16:57 --   SUB:	FakeRootPart	|	Part
+16:16:57 --   SUB:	RootPart	|	Part
+16:16:57 -- CHILD:	Plant Bros	| CLASS:	Model	| PARTS:	212
+16:16:57 --   PIVOT:	-375.9504699707031, 1.6140434741973877, 9.821320533752441
+16:16:57 --   PRIMARY:	RootPart
+16:16:57 --   SUB:	Plane.016	|	MeshPart
+16:16:57 --   SUB:	Plane.036	|	MeshPart
+16:16:57 --   SUB:	Plane.035	|	MeshPart
+16:16:57 --   SUB:	Plane.047	|	MeshPart
+16:16:57 --   SUB:	Plane.026	|	MeshPart
+16:16:57 --   SUB:	Plane.020	|	MeshPart
+16:16:57 --   SUB:	Plane.001	|	MeshPart
+16:16:57 --   SUB:	Plane.050	|	MeshPart
+16:16:57 --   SUB:	Plane.027	|	MeshPart
+16:16:57 --   SUB:	Plane.056	|	MeshPart
+16:16:57 --   SUB:	Plane.045	|	MeshPart
+16:16:57 --   SUB:	Plane.055	|	MeshPart
+16:16:57 --   SUB:	Plane.029	|	MeshPart
+16:16:57 --   SUB:	Plane.058	|	MeshPart
+16:16:57 --   SUB:	Plane.017	|	MeshPart
+16:16:57 --   SUB:	AnimationController	|	Humanoid
+16:16:57 --   SUB:	Plane.049	|	MeshPart
+16:16:57 --   SUB:	Plane.034	|	MeshPart
+16:16:57 --   SUB:	Plane.025	|	MeshPart
+16:16:57 --   SUB:	Plane.038	|	MeshPart
+16:16:57 --   SUB:	Plane.023	|	MeshPart
+16:16:57 --   SUB:	Plane.052	|	MeshPart
+16:16:57 --   SUB:	Plane.011	|	MeshPart
+16:16:57 --   SUB:	Plane.060	|	MeshPart
+16:16:57 --   SUB:	Plane.021	|	MeshPart
+16:16:57 --   SUB:	Plane.062	|	MeshPart
+16:16:57 --   SUB:	Plane.037	|	MeshPart
+16:16:57 --   SUB:	Plane.061	|	MeshPart
+16:16:57 --   SUB:	Plane.002	|	MeshPart
+16:16:57 --   SUB:	Plane.003	|	MeshPart
+16:16:57 --   SUB:	Plane.013	|	MeshPart
+16:16:57 --   SUB:	Plane.044	|	MeshPart
+16:16:57 --   SUB:	Plane.009	|	MeshPart
+16:16:57 --   SUB:	Plane.046	|	MeshPart
+16:16:57 --   SUB:	Plane.015	|	MeshPart
+16:16:57 --   SUB:	Plane.018	|	MeshPart
+16:16:57 --   SUB:	Plane.019	|	MeshPart
+16:16:57 --   SUB:	Plane.005	|	MeshPart
+16:16:58 --   SUB:	Plane.022	|	MeshPart
+16:16:58 --   SUB:	Plane.004	|	MeshPart
+16:16:58 --   SUB:	Plane.033	|	MeshPart
+16:16:58 --   SUB:	Plane.059	|	MeshPart
+16:16:58 --   SUB:	Plane.031	|	MeshPart
+16:16:58 --   SUB:	Plane.028	|	MeshPart
+16:16:58 --   SUB:	Plane.032	|	MeshPart
+16:16:58 --   SUB:	Plane.057	|	MeshPart
+16:16:58 --   SUB:	Plane.014	|	MeshPart
+16:16:58 --   SUB:	RootPart	|	Part
+16:16:58 --   SUB:	FakeRootPart	|	Part
+16:16:58 --   SUB:	Plane.048	|	MeshPart
+16:16:58 --   SUB:	Plane.030	|	MeshPart
+16:16:58 -- CHILD:	La Grande Combinasion	| CLASS:	Model	| PARTS:	164
+16:16:58 --   PIVOT:	-372.8410339355469, 0.05933570861816406, 18.32846450805664
+16:16:58 --   PRIMARY:	RootPart
+16:16:58 --   SUB:	AnimationController	|	Humanoid
+16:16:58 --   SUB:	Tralalelo Tralala.003	|	MeshPart
+16:16:58 --   SUB:	Tralalelo Tralala.002	|	MeshPart
+16:16:58 --   SUB:	Cube.031	|	MeshPart
+16:16:58 --   SUB:	Plane	|	MeshPart
+16:16:58 --   SUB:	trippitroppi.001	|	MeshPart
+16:16:58 --   SUB:	Cube	|	MeshPart
+16:16:58 --   SUB:	Cube.001	|	MeshPart
+16:16:58 --   SUB:	trippitroppi.004	|	MeshPart
+16:16:58 --   SUB:	Tralalelo Tralala.001	|	MeshPart
+16:16:58 --   SUB:	Cube.004	|	MeshPart
+16:16:58 --   SUB:	Cube.005	|	MeshPart
+16:16:58 --   SUB:	Cube.002	|	MeshPart
+16:16:58 --   SUB:	Cube.003	|	MeshPart
+16:16:58 --   SUB:	Tralalelo Tralala	|	MeshPart
+16:16:58 --   SUB:	VfxInstance	|	Part
+16:16:58 --   SUB:	FakeRootPart	|	Part
+16:16:58 --   SUB:	RootPart	|	Part
+16:16:58 -- CHILD:	La Vacca Saturno Saturnita	| CLASS:	Model	| PARTS:	56
+16:16:58 --   PIVOT:	-373.93975830078125, 4.648333549499512, 15.371593475341797
+16:16:58 --   PRIMARY:	RootPart
+16:16:58 --   SUB:	Sphere.003	|	MeshPart
+16:16:58 --   SUB:	Cube.022	|	MeshPart
+16:16:58 --   SUB:	Cube.021	|	MeshPart
+16:16:58 --   SUB:	Cube.018	|	MeshPart
+16:16:58 --   SUB:	Cube.029	|	MeshPart
+16:16:58 --   SUB:	AnimationController	|	Humanoid
+16:16:58 --   SUB:	Cube.028	|	MeshPart
+16:16:58 --   SUB:	Cube.024	|	MeshPart
+16:16:58 --   SUB:	Cube.016	|	MeshPart
+16:16:58 --   SUB:	VfxInstance	|	Part
+16:16:58 --   SUB:	RootPart	|	Part
+16:16:58 --   SUB:	FakeRootPart	|	Part
+16:16:58 -- 
+==========	ReplicatedStorage.Others.AnimalTemplate	==========
+16:16:58 -- CHILD:	HumanoidRootPart	| CLASS:	Part	| PARTS:	1
+16:16:58 --   SUB:	PromptAttachment	|	Attachment
+16:16:58 -- 
+[MIG INSPECT] FINALIZADO
